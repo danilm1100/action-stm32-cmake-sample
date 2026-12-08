@@ -18,7 +18,7 @@ permissions:
 jobs:
   test:
     name: Build & Test
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, stm32]
     strategy:
       matrix:
         config: [Debug, Release]
