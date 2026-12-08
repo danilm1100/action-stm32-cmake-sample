@@ -16,7 +16,7 @@ This repository provides **comprehensive compatibility testing** for the [uoohyo
 
 <!-- TEST_RESULTS_START -->
 
-## Test Results
+## Te st Results
 
 Results below refer to the linked completed main-branch run, not a moving branch badge. Missing or legacy configuration evidence is not a passing result.
 
