@@ -49,6 +49,10 @@ jobs:
           python3 .github/scripts/verify_output.py "$BUILD_OUTCOME" \
             'f103c8t6_project/build/${{ matrix.config }}' 'f103c8t6_project/build/${{ matrix.config }}/f103c8t6_project.elf' --elf
           echo "status=success" >> "$GITHUB_OUTPUT"
+          
+      - name: Run Automation Tests
+        if: always()
+        run: python3 test_automation.py
 
       - name: Save Test Result
         if: always()
